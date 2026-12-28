@@ -1,5 +1,10 @@
-erDiagram
+# Incident Management System
 
+## Database Schema
+
+
+```mermaid
+erDiagram
     %% ==========================================
     %% 1. ORGANISATION MANAGEMENT
     %% ==========================================
@@ -752,3 +757,4 @@ erDiagram
     EMPLOYEES o|--o{ AUDIT_LOGS : performs
     ADMIN_USERS o|--o{ AUDIT_LOGS : performs
     INCIDENTS o|--o{ AUDIT_LOGS : tracks
+```
